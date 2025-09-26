@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //
+        let soma = 0;
+        let r = "";
+
+        do {
+            let n = parseInt(prompt("Informe número"));
+            soma = soma + n;
+            r = prompt("Deseja continuar? s/n");
+        } while(r == 's' || r == 'S');
+        alert("A soma é " + soma);
+
+    </script>
+</body>
+</html>

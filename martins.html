@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        while(true){
+
+        let codigo = parseInt(prompt("Código do produto"));
+        let quant  = parseInt(prompt("Quantidade"));
+        let total = 0.0;
+        switch(codigo) {
+            case 10:
+                total = quant * 40;
+                break;
+            case 11:
+                total = quant * 150;
+                break;
+            case 12:
+                total = quant * 15;
+                break;
+            case 13:
+                total = quant * 35;
+                break;
+            case 14:
+                total = quant * 20;
+                break;
+       
+         }
+         
+        }
+        alert("O valor é: " + total);
+    </script>
+</body>
+</html>

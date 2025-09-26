@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var nome = "Luis"; //String
+        var idade = 44; //int
+        var tarifa = 4.70; //float
+
+        nome = prompt("Informe o seu nome");
+        alert("Olá, " + nome);
+    </script>
+    <form>
+        <input type="text" name="nome" id="nome" />
+        <input type="button" value="Ok" 
+        onclick="alert('Olá, ' + 
+            document.getElementById('nome').value)" />
+    </form>
+</body>
+</html>

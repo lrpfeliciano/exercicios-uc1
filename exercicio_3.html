@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var valorHoraAula = parseFloat(
+            prompt("Informe o valor da hora aula")
+        );
+        var numeroHoras = parseInt(
+            prompt("Número de horas trabalhadas no mês")
+        );
+        var totalDesconto = parseFloat(
+            prompt("Informe o total de descontos")
+        );
+        var salarioliquido = valorHoraAula * numeroHoras; 
+        salarioliquido = salarioliquido - totalDesconto;
+        alert("O salário líquido é: " + salarioliquido);
+
+    </script>
+</body>
+</html>

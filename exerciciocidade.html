@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let quantTotal = 0; //Quantidade Geral
+        let quantMaior18 = 0; //Quantidade das maiores de 18 anos 
+        let soma = 0; //Soma de todas as idades
+        let media = 0;
+        while (true) {
+            let idade = parseInt(prompt("Informe idade"));
+            quantTotal = quantTotal + 1;
+            soma = soma + idade;
+            media = soma / quantTotal;
+            if (idade >= 18){
+                quantMaior18 = quantMaior18 + 1;
+            }
+            let r = prompt("Deseja continuar? (s/n)");
+            if (r.substring(0,1).toLowerCase() == 'n'){
+                break;
+            }
+        }
+        alert("Quantidade de pessoas informadas: " + quantTotal 
+            + "\nQuantidade de pessoas maiores de 18 anos: " 
+            + quantMaior18 + "\nA média das idades: "
+            + media);
+
+
+
+
+
+
+    </script>
+</body>
+</html>
